@@ -1,0 +1,88 @@
+
+/* basic reset */
+
+@import url('https://fonts.googleapis.com/css2?family=Kantumruy+Pro:ital,wght@0,100..700;1,100..700&family=Nata+Sans:wght@100..900&display=swap');
+
+
+*{
+          margin: 0;
+          padding: 0;
+          box-sizing: border-box;
+}
+
+body{
+          min-height: 100vh;
+          display: flex;
+          justify-content: center;
+          align-items: center;
+          background-color: #F2FFCD;
+          font-family: 'Kantumruy Pro', "Nata Sans",sans-serif;
+}
+
+.container{
+          text-align: center;
+          width: 100%;
+          padding: 1.2rem;
+}
+
+h1{
+          font-size: 2rem;
+          color: #047AB1;
+          margin-bottom: 40px;
+
+}
+
+.board{
+          display: flex;
+          justify-content: space-around;
+          align-items: flex-start;
+          width: 100%;
+          max-width: 1200px;
+          margin: 0 auto;
+          gap: 20px;
+}
+
+.list{
+          background-color: #e0f5a7;
+          padding: 1rem;
+          border-radius: 8px;
+          width: 30%;
+          min-height: 400px;
+          box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.list h2{
+          margin-bottom: 1rem;
+          color: #333;
+          font-size: 1.5rem;
+}
+
+.card{
+          background-color: #fff;
+          padding: 1rem;
+          margin-bottom: 1rem;
+          border-radius: 4px;
+          box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+          cursor: grab;
+          transition: background-color 0.3s ease;
+          font-size: 1.3rem;
+}
+.card:active{
+          cursor: grabbing;
+          transform: scale(1.05);
+          box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2);
+}
+
+.list.over{
+          background-color: #bde749;
+}
+
+@media (max-width: 768px) {
+          .board{
+                    flex-direction: column;
+                    align-items: center;
+          }
+          .list{
+                    width: 80%;
+          }
+}
